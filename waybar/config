@@ -1,0 +1,37 @@
+{
+ 
+
+  "layer": "top",
+  "exclusive": true,
+  "position": "top",
+  "height": 35,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": [],
+  "modules-right": ["custom/battery-health", "custom/hello", "custom/song", "clock", "custom/date"],
+
+  "custom/song": {
+    "exec": "playerctl metadata --format '{{ artist }} - {{ title }}'",
+    "interval": 5
+  },
+
+  "custom/hello": {
+    "exec": "echo 🌙 Peace Mode ",
+    "interval": 30
+  },
+
+  "custom/date": {
+    "exec": "date '+%a, %b %d'",
+    "interval": 60
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "interval": 60
+  },
+
+  "custom/battery-health": {
+    "exec": "~/.config/waybar/scripts/battery.sh",
+    "interval": 30
+  }
+}
+

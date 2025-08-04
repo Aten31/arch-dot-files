@@ -1,0 +1,54 @@
+/* Base font and look */
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  background: transparent;
+  color: #e0e0e0;
+}
+
+/* The bar container */
+window#waybar {
+  background: rgba(20, 20, 30, 0.6);
+  border-radius: 12px;
+  margin: 8px;
+  padding: 5px 12px;
+}
+
+/* Spacing for modules */
+#custom-song,
+#custom-date,
+#clock,
+#custom-battery-health,
+#custom-hello {
+  padding: 0 10px;
+}
+
+/* Optional: highlight current song */
+#custom-song {
+  font-style: italic;
+  color: #b8c0ff;
+}
+
+/* Peace mode emoji look */
+#custom-hello {
+  color: #cba6f7;
+  font-weight: bold;
+}
+
+/* Time */
+#clock {
+  color: #f5c2e7;
+}
+
+/* Date */
+#custom-date {
+  color: #94e2d5;
+}
+
+/* Battery */
+#custom-battery-health {
+  color: #fab387;
+}
+
+
